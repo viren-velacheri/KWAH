@@ -1,52 +1,43 @@
-## Koko-Wants-A-Home
-### http://www.kokowantsahome.org
-#### Please note: The code posted has been stripped of all the secure authorization information required for production deployment.
+# Koko Wants A Home
 
-#### Built using:
-* *Frontend : Responsive [Bootstrap](http://getbootstrap.com) + [jQuery](https://jquery.com)*
-* *Backend  : [Node.js](http://nodejs.org) with [Express](http://expressjs.com) middleware and [Mongo](https://www.mongodb.com) as the database.*
-* *Deployed using: [Heroku](https://www.heroku.com)*
-* *Email service: [Mailgun](http://www.mailgun.com)*
-* *Data update: Using [scrapy](http://scrapy.org) as webcrawler*
+A mobile-friendly dog adoption site that makes it faster to find a dog at the Austin Animal Center. It lets adopters search with many filters, save favorites, hide dogs that are not a fit, and get an email when new dogs match a saved search.
 
-Koko wants a home is a simple website that makes adopting a dog from the *Austin Animal Center*, easier and faster.
-We got this idea when we were adopting our dog Koko. It was difficult to search for dogs on the Austin Animal Center website.
-It had very primitive search capabilities.
-It was hard to keep track of which dogs we had already seen, which were the new dogs ,without browsing through the entire list.
-In this age of smartphones the Austin Animal Center website is not mobile friendly, check out the screenshot below.
-#### Screenshot of Austin Animal Shelter website (terrible rendering on a phone)
-![aas-pic1](/app-screenshots/austin-shelter-site-1.png "austin animal shelter")
+Built in 2015 and originally hosted at kokowantsahome.org. **[Watch the how-to video](https://youtu.be/fKiBYc-4oR8)**
 
-### Koko Wants A Home : screenshots highlighting features
-#### Home page
-![homepage-pic1](/app-screenshots/homepage.png "kwah home")
+> The code here has been stripped of the credentials used in production.
 
-#### Login page :Single sign on using OAuth2 services from Google and Facebook.
-![loginpage-pic1](/app-screenshots/login-page.png "Login")
+## Why
 
-#### Dogs displayed as scrollable list of Panels
-![fav-pic1](/app-screenshots/scroll-panel.png "kwah scroll ")
+We built this while adopting our dog, Koko. The shelter's website had only basic search, made it hard to tell which dogs were new, and did not work well on a phone.
 
-#### Details on a dog displayed as a modal
-![homepage-pic1](/app-screenshots/dog-details.png "kwah details")
+<img src="/app-screenshots/austin-shelter-site-1.png" alt="The original Austin Animal Center website rendered on a phone" width="320">
 
-#### Save to favorites llist
-![fav-pic1](/app-screenshots/favorites.png "kwah favorites")
+## Features
 
-#### Add dogs to unsuitable list
-![fav-pic1](/app-screenshots/deselect.png "kwah deselect")
+- **Search with many criteria,** with tips for building queries
+- **Favorites and an unsuitable list,** so you only see dogs you have not ruled out
+- **Saved searches with email alerts** when new dogs match
+- **Single sign-on** with Google and Facebook through OAuth 2.0
+- **Automatic data updates** from a Scrapy web crawler that pulls current listings for more than 500 dogs
 
-#### Search using many criteria
-![homepage-pic1](/app-screenshots/search-tips.png "kwah search")
+## Tech stack
 
-#### Save search modal dialog
-![save-pic1](/app-screenshots/save-search.png "kwah save")
+| Layer | Choice |
+|---|---|
+| Frontend | Responsive [Bootstrap](https://getbootstrap.com) and [jQuery](https://jquery.com) |
+| Backend | [Node.js](https://nodejs.org) with [Express](https://expressjs.com) |
+| Database | [MongoDB](https://www.mongodb.com) |
+| Email | [Mailgun](https://www.mailgun.com) |
+| Data updates | [Scrapy](https://scrapy.org) web crawler |
+| Hosting | [Heroku](https://www.heroku.com) |
 
-#### Notify via email when new dogs match search
-![homepage-pic1](/app-screenshots/email-notify.png "kwah notify")
+## Screenshots
 
-#### Delete search modal dialog
-![delete-pic1](/app-screenshots/delete-search.png "kwah delete")
-
-#### Quick Help modal
-![help-pic1](/app-screenshots/help-modal.png "kwah help")
+| | |
+|---|---|
+| **Home page**<br><img src="/app-screenshots/homepage.png" alt="Home page" width="380"> | **Login with Google or Facebook**<br><img src="/app-screenshots/login-page.png" alt="Login page" width="380"> |
+| **Scrollable list of dogs**<br><img src="/app-screenshots/scroll-panel.png" alt="Dog list" width="380"> | **Dog details**<br><img src="/app-screenshots/dog-details.png" alt="Dog details" width="380"> |
+| **Favorites list**<br><img src="/app-screenshots/favorites.png" alt="Favorites" width="380"> | **Unsuitable list**<br><img src="/app-screenshots/deselect.png" alt="Unsuitable list" width="380"> |
+| **Search with many criteria**<br><img src="/app-screenshots/search-tips.png" alt="Search tips" width="380"> | **Save a search**<br><img src="/app-screenshots/save-search.png" alt="Save search" width="380"> |
+| **Email alerts for new matches**<br><img src="/app-screenshots/email-notify.png" alt="Email notification" width="380"> | **Delete a saved search**<br><img src="/app-screenshots/delete-search.png" alt="Delete search" width="380"> |
+| **Quick help**<br><img src="/app-screenshots/help-modal.png" alt="Help" width="380"> | |
